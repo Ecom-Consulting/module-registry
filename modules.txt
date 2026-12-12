@@ -11,6 +11,7 @@ centralized_chat
 centralized_chat_ai
 centralized_chat_payos
 centralized_chat_tiktokshop
+centralized_chat_zalo
 ecom_slide_local_video
 payment_vietqr_by_payos
 payos_payment_provider
