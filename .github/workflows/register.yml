@@ -40,3 +40,24 @@ jobs:
             --field sha="$CURRENT_SHA"
 
           echo "Registered $REPO_NAME"
+
+  notify-odoo-apps:
+    # A push to a version branch (17.0, 18.0, 19.0) of a module repo: odoo-apps pulls the module into
+    # its branch of the same name (odoo-apps .github/workflows/sync-modules.yml).
+    if: github.event_name == 'push' && endsWith(github.ref_name, '.0')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Notify odoo-apps
+        env:
+          GH_TOKEN: ${{ secrets.ORG_PAT }}
+          REPO: ${{ github.event.repository.name }}
+          BRANCH: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          gh api repos/Ecom-Consulting/odoo-apps/dispatches \
+            -f event_type=module-updated \
+            -f "client_payload[repo]=$REPO" \
+            -f "client_payload[branch]=$BRANCH" \
+            -f "client_payload[sha]=$SHA"
+          echo "odoo-apps notified: $REPO@$BRANCH ($SHA)"

@@ -3,6 +3,7 @@ name: Register Module
 on:
   push:
     branches:
+      - '17.0'
       - '18.0'
       - '19.0'
       - main
