@@ -7,6 +7,7 @@ antbiz_tiktok_shop
 auth_oauth_zalo
 auth_otp
 auth_otp_zalo
+centralized_chat
 centralized_chat_ai
 centralized_chat_payos
 centralized_chat_tiktokshop
