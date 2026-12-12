@@ -11,7 +11,7 @@ This is the **central public registry** for Ecom-Consulting Odoo module reposito
 
 When `modules.txt` is updated, two sync workflows in `ecom` and `odoo-apps` automatically open PRs to add the new repo as a submodule on each Odoo version branch.
 
-A push to a version branch (17.0, 18.0, 19.0) of a module repo also notifies `odoo-apps` (job `notify-odoo-apps` in `register.yml`, repository_dispatch `module-updated`): its `sync-modules.yml` pulls the module into the odoo-apps branch of the same name and publishes it. Module repos need the repository secret `ORG_PAT` (GitHub Free: organization secrets do not reach private repos); `odoo-apps/scripts/set_org_pat.sh` sets it everywhere.
+A push to a version branch (17.0, 18.0, 19.0, 20.0) of a module repo also notifies `odoo-apps` (job `notify-odoo-apps` in `register.yml`, repository_dispatch `module-updated`): its `sync-modules.yml` pulls the module into the odoo-apps branch of the same name and publishes it. Module repos need the repository secret `ORG_PAT` (GitHub Free: organization secrets do not reach private repos); `odoo-apps/scripts/set_org_pat.sh` sets it everywhere.
 
 ## How a new module enters the system
 
