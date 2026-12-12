@@ -3,6 +3,7 @@ antbiz_ecom_theme
 antbiz_tiktok_product
 antbiz_tiktok_sale
 antbiz_tiktok_shop
+auth_oauth_zalo
 auth_otp
 auth_otp_zalo
 centralized_chat_ai
