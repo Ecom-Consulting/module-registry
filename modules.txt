@@ -8,5 +8,6 @@ centralized_chat_payos
 centralized_chat_tiktokshop
 ecom_slide_local_video
 payment_vietqr_by_payos
+payos_payment_provider
 product_backend_fuzzy_search
 vn_address
