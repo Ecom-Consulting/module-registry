@@ -1,5 +1,6 @@
 ai_provider
 antbiz_ecom_theme
+antbiz_tiktok_login
 antbiz_tiktok_product
 antbiz_tiktok_sale
 antbiz_tiktok_shop
